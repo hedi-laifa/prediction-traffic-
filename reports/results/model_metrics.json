@@ -1,0 +1,128 @@
+{
+  "selection_protocol": "Select by lowest chronological validation RMSE; tie-break by validation MAE. Test metrics are reported after selection and are not used to select.",
+  "best_model": "RandomForestRegressor",
+  "best_model_validation_metrics": {
+    "mae": 207.83658478358947,
+    "rmse": 303.4614253973921,
+    "r2": 0.976173965373001
+  },
+  "best_model_test_metrics": {
+    "mae": 201.65931600409237,
+    "rmse": 293.661088948901,
+    "r2": 0.9779919529383538
+  },
+  "split_summary": {
+    "train": {
+      "row_count": 28403,
+      "start": "2012-10-02 09:00:00",
+      "end": "2017-05-10 05:00:00"
+    },
+    "validation": {
+      "row_count": 6086,
+      "start": "2017-05-10 06:00:00",
+      "end": "2018-01-19 15:00:00"
+    },
+    "test": {
+      "row_count": 6086,
+      "start": "2018-01-19 16:00:00",
+      "end": "2018-09-30 23:00:00"
+    },
+    "configured_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15000000000000005
+    },
+    "timestamp_boundaries": {
+      "train_through_epoch_seconds": 1494410400,
+      "validation_through_epoch_seconds": 1516395600
+    }
+  },
+  "feature_importance": {
+    "traffic_volume_lag_1h": 0.4937147475399834,
+    "traffic_volume_lag_24h": 0.3080994078477487,
+    "hour": 0.1544726908881171,
+    "weekend": 0.028486240630665523,
+    "day_of_week": 0.010479330892231667,
+    "holiday": 0.00240549872293419,
+    "temp": 0.0010064119670439445,
+    "month": 0.000717568277201346,
+    "weather_main": 0.00030912459966569376,
+    "clouds_all": 0.00024071954738611793,
+    "rain_1h": 6.33989482331998e-05,
+    "snow_1h": 4.860138789280142e-06
+  },
+  "results": [
+    {
+      "model": "Baseline: average for hour and weekday",
+      "kind": "baseline",
+      "selected": false,
+      "validation_mae": 285.0044783349625,
+      "validation_rmse": 501.4005992454986,
+      "validation_r2": 0.9349549159674521,
+      "test_mae": 260.84580732486694,
+      "test_rmse": 448.10986074661923,
+      "test_r2": 0.9487542683831037
+    },
+    {
+      "model": "Baseline: same hour last week",
+      "kind": "baseline",
+      "selected": false,
+      "validation_mae": 331.02486646358926,
+      "validation_rmse": 636.666004006313,
+      "validation_r2": 0.8951259347958229,
+      "test_mae": 321.6761331410994,
+      "test_rmse": 624.4131489710187,
+      "test_r2": 0.9004977786999803
+    },
+    {
+      "model": "Baseline: previous hour",
+      "kind": "baseline",
+      "selected": false,
+      "validation_mae": 587.4791252274323,
+      "validation_rmse": 823.658890576038,
+      "validation_r2": 0.8244747651062243,
+      "test_mae": 588.7698035142863,
+      "test_rmse": 813.7937320928086,
+      "test_r2": 0.8309880636721936
+    },
+    {
+      "model": "LinearRegression",
+      "kind": "model",
+      "validation_mae": 351.55036655595586,
+      "validation_rmse": 489.27176608064786,
+      "validation_r2": 0.9380637236221371,
+      "test_mae": 345.1653385140399,
+      "test_rmse": 478.2482633757476,
+      "test_r2": 0.9416292196135795,
+      "selected": false
+    },
+    {
+      "model": "RandomForestRegressor",
+      "kind": "model",
+      "validation_mae": 207.83658478358947,
+      "validation_rmse": 303.4614253973921,
+      "validation_r2": 0.976173965373001,
+      "test_mae": 201.65931600409237,
+      "test_rmse": 293.661088948901,
+      "test_r2": 0.9779919529383538,
+      "selected": true
+    },
+    {
+      "model": "GBTRegressor",
+      "kind": "model",
+      "validation_mae": 214.25053553767867,
+      "validation_rmse": 313.5426414989078,
+      "validation_r2": 0.9745646330546595,
+      "test_mae": 205.17858898778394,
+      "test_rmse": 299.33300519191675,
+      "test_r2": 0.977133594119743,
+      "selected": false
+    }
+  ],
+  "prediction_scatter_sample_size": 2000,
+  "visualizations": [
+    "model_metrics_comparison.png",
+    "test_actual_vs_predicted.png",
+    "test_weekly_actual_vs_predicted.png"
+  ]
+}

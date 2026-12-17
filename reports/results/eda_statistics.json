@@ -1,0 +1,1872 @@
+{
+  "dataset_path": "data/processed/traffic_cleaned.parquet",
+  "generated_at": "2026-12-17T22:51:20+01:00",
+  "spark_session_timezone": "America/Chicago",
+  "record_count": 40575,
+  "time_range": {
+    "start": "2012-10-02 09:00:00",
+    "end": "2018-09-30 23:00:00"
+  },
+  "time_gaps": {
+    "observed_hours": 40575,
+    "expected_hours": 52551,
+    "missing_hours": 11976,
+    "minimum_gap_hours": 24,
+    "gap_count": 12,
+    "longest_gaps": [
+      {
+        "last_observation": "2014-08-08 01:00:00",
+        "next_observation": "2015-06-11 20:00:00",
+        "duration_days": 307.8
+      },
+      {
+        "last_observation": "2013-10-27 01:00:00",
+        "next_observation": "2013-11-06 04:00:00",
+        "duration_days": 10.2
+      },
+      {
+        "last_observation": "2015-06-14 20:00:00",
+        "next_observation": "2015-06-19 18:00:00",
+        "duration_days": 4.9
+      },
+      {
+        "last_observation": "2014-04-29 08:00:00",
+        "next_observation": "2014-05-04 05:00:00",
+        "duration_days": 4.9
+      },
+      {
+        "last_observation": "2015-10-23 11:00:00",
+        "next_observation": "2015-10-27 08:00:00",
+        "duration_days": 3.9
+      }
+    ]
+  },
+  "traffic_volume": {
+    "mean": 3290.650474430068,
+    "median_approx": 3423.0,
+    "stddev": 1984.7729092722207,
+    "minimum": 0,
+    "maximum": 7280
+  },
+  "temperature_traffic_pearson_correlation": 0.1397069468864684,
+  "temperature_record_count": 40575,
+  "rainfall_record_count": 40575,
+  "rush_hours_by_average_traffic": [
+    {
+      "hour": 16,
+      "average_traffic": 5708.6145284124195,
+      "record_count": 1707
+    },
+    {
+      "hour": 17,
+      "average_traffic": 5350.830528846154,
+      "record_count": 1664
+    },
+    {
+      "hour": 15,
+      "average_traffic": 5271.737823211064,
+      "record_count": 1663
+    }
+  ],
+  "average_traffic_by_hour": [
+    {
+      "hour": 0,
+      "average_traffic": 844.8543238537435,
+      "record_count": 1723
+    },
+    {
+      "hour": 1,
+      "average_traffic": 521.3187134502924,
+      "record_count": 1710
+    },
+    {
+      "hour": 2,
+      "average_traffic": 392.6370064820271,
+      "record_count": 1697
+    },
+    {
+      "hour": 3,
+      "average_traffic": 373.21030557219893,
+      "record_count": 1669
+    },
+    {
+      "hour": 4,
+      "average_traffic": 701.3176746917205,
+      "record_count": 1703
+    },
+    {
+      "hour": 5,
+      "average_traffic": 2103.66706231454,
+      "record_count": 1685
+    },
+    {
+      "hour": 6,
+      "average_traffic": 4172.058229352347,
+      "record_count": 1683
+    },
+    {
+      "hour": 7,
+      "average_traffic": 4769.831339712919,
+      "record_count": 1672
+    },
+    {
+      "hour": 8,
+      "average_traffic": 4593.599763173475,
+      "record_count": 1689
+    },
+    {
+      "hour": 9,
+      "average_traffic": 4394.778523489933,
+      "record_count": 1639
+    },
+    {
+      "hour": 10,
+      "average_traffic": 4204.876832844575,
+      "record_count": 1705
+    },
+    {
+      "hour": 11,
+      "average_traffic": 4498.458908218357,
+      "record_count": 1667
+    },
+    {
+      "hour": 12,
+      "average_traffic": 4739.118794326241,
+      "record_count": 1692
+    },
+    {
+      "hour": 13,
+      "average_traffic": 4741.578003586372,
+      "record_count": 1673
+    },
+    {
+      "hour": 14,
+      "average_traffic": 4957.022981732469,
+      "record_count": 1697
+    },
+    {
+      "hour": 15,
+      "average_traffic": 5271.737823211064,
+      "record_count": 1663
+    },
+    {
+      "hour": 16,
+      "average_traffic": 5708.6145284124195,
+      "record_count": 1707
+    },
+    {
+      "hour": 17,
+      "average_traffic": 5350.830528846154,
+      "record_count": 1664
+    },
+    {
+      "hour": 18,
+      "average_traffic": 4306.4673008323425,
+      "record_count": 1682
+    },
+    {
+      "hour": 19,
+      "average_traffic": 3311.0213903743315,
+      "record_count": 1683
+    },
+    {
+      "hour": 20,
+      "average_traffic": 2869.703920421299,
+      "record_count": 1709
+    },
+    {
+      "hour": 21,
+      "average_traffic": 2699.3609154929577,
+      "record_count": 1704
+    },
+    {
+      "hour": 22,
+      "average_traffic": 2224.418848167539,
+      "record_count": 1719
+    },
+    {
+      "hour": 23,
+      "average_traffic": 1490.7103448275861,
+      "record_count": 1740
+    }
+  ],
+  "average_traffic_by_day_of_week": [
+    {
+      "day_of_week": 1,
+      "average_traffic": 2426.2494838265657,
+      "record_count": 5812
+    },
+    {
+      "day_of_week": 2,
+      "average_traffic": 3313.5606138989483,
+      "record_count": 5799
+    },
+    {
+      "day_of_week": 3,
+      "average_traffic": 3534.7171664036473,
+      "record_count": 5703
+    },
+    {
+      "day_of_week": 4,
+      "average_traffic": 3608.2760641047735,
+      "record_count": 5803
+    },
+    {
+      "day_of_week": 5,
+      "average_traffic": 3653.9146110056927,
+      "record_count": 5797
+    },
+    {
+      "day_of_week": 6,
+      "average_traffic": 3674.777607622937,
+      "record_count": 5877
+    },
+    {
+      "day_of_week": 7,
+      "average_traffic": 2822.564661134163,
+      "record_count": 5784
+    }
+  ],
+  "average_traffic_by_month": [
+    {
+      "month": 1,
+      "average_traffic": 3060.2242703533025,
+      "record_count": 3255
+    },
+    {
+      "month": 2,
+      "average_traffic": 3230.793492268041,
+      "record_count": 3104
+    },
+    {
+      "month": 3,
+      "average_traffic": 3382.4633627242324,
+      "record_count": 3289
+    },
+    {
+      "month": 4,
+      "average_traffic": 3373.742464149839,
+      "record_count": 3417
+    },
+    {
+      "month": 5,
+      "average_traffic": 3378.407150776053,
+      "record_count": 3608
+    },
+    {
+      "month": 6,
+      "average_traffic": 3421.882082695253,
+      "record_count": 3265
+    },
+    {
+      "month": 7,
+      "average_traffic": 3237.695093457944,
+      "record_count": 4280
+    },
+    {
+      "month": 8,
+      "average_traffic": 3430.323886639676,
+      "record_count": 3705
+    },
+    {
+      "month": 9,
+      "average_traffic": 3318.8492726709997,
+      "record_count": 3231
+    },
+    {
+      "month": 10,
+      "average_traffic": 3388.0372233400403,
+      "record_count": 2982
+    },
+    {
+      "month": 11,
+      "average_traffic": 3215.941005802708,
+      "record_count": 3102
+    },
+    {
+      "month": 12,
+      "average_traffic": 3040.194486065328,
+      "record_count": 3337
+    }
+  ],
+  "weekday_weekend_comparison": {
+    "weekday_average": 3557.4404568825703,
+    "weekend_average": 2623.9285960676093,
+    "weekend_percent_change": -26.241109925224414
+  },
+  "average_traffic_by_weather_main": [
+    {
+      "weather_main": "Clear",
+      "average_traffic": 3055.164995510326,
+      "record_count": 13364
+    },
+    {
+      "weather_main": "Clouds",
+      "average_traffic": 3616.7097798055943,
+      "record_count": 15123
+    },
+    {
+      "weather_main": "Drizzle",
+      "average_traffic": 3153.4945945945947,
+      "record_count": 370
+    },
+    {
+      "weather_main": "Fog",
+      "average_traffic": 2653.768233387358,
+      "record_count": 617
+    },
+    {
+      "weather_main": "Haze",
+      "average_traffic": 3668.8326359832636,
+      "record_count": 478
+    },
+    {
+      "weather_main": "Mist",
+      "average_traffic": 2881.515361315448,
+      "record_count": 2311
+    },
+    {
+      "weather_main": "Rain",
+      "average_traffic": 3398.1482384223355,
+      "record_count": 4513
+    },
+    {
+      "weather_main": "Smoke",
+      "average_traffic": 4443.0,
+      "record_count": 2
+    },
+    {
+      "weather_main": "Snow",
+      "average_traffic": 3011.916367552046,
+      "record_count": 2786
+    },
+    {
+      "weather_main": "Squall",
+      "average_traffic": 2061.75,
+      "record_count": 4
+    },
+    {
+      "weather_main": "Thunderstorm",
+      "average_traffic": 3011.111221449851,
+      "record_count": 1007
+    }
+  ],
+  "temperature_binned_averages": [
+    {
+      "center": 245.057,
+      "average_traffic": 1716.655172413793,
+      "record_count": 29
+    },
+    {
+      "center": 248.391,
+      "average_traffic": 2399.179810725552,
+      "record_count": 317
+    },
+    {
+      "center": 251.725,
+      "average_traffic": 2619.9594594594596,
+      "record_count": 518
+    },
+    {
+      "center": 255.059,
+      "average_traffic": 3022.573806881243,
+      "record_count": 901
+    },
+    {
+      "center": 258.393,
+      "average_traffic": 2950.477570093458,
+      "record_count": 1070
+    },
+    {
+      "center": 261.727,
+      "average_traffic": 2996.748837209302,
+      "record_count": 1290
+    },
+    {
+      "center": 265.061,
+      "average_traffic": 3033.7573570238756,
+      "record_count": 1801
+    },
+    {
+      "center": 268.395,
+      "average_traffic": 3042.0016906170754,
+      "record_count": 2366
+    },
+    {
+      "center": 271.729,
+      "average_traffic": 3093.2339130434784,
+      "record_count": 3450
+    },
+    {
+      "center": 275.063,
+      "average_traffic": 3292.788532351394,
+      "record_count": 3802
+    },
+    {
+      "center": 278.397,
+      "average_traffic": 3358.4895182052223,
+      "record_count": 2719
+    },
+    {
+      "center": 281.731,
+      "average_traffic": 3216.032889258951,
+      "record_count": 2402
+    },
+    {
+      "center": 285.065,
+      "average_traffic": 3166.6875416389075,
+      "record_count": 3002
+    },
+    {
+      "center": 288.399,
+      "average_traffic": 3124.2771213748656,
+      "record_count": 3724
+    },
+    {
+      "center": 291.733,
+      "average_traffic": 3091.2412231030576,
+      "record_count": 4415
+    },
+    {
+      "center": 295.067,
+      "average_traffic": 3453.7199903776764,
+      "record_count": 4157
+    },
+    {
+      "center": 298.401,
+      "average_traffic": 4080.766690340909,
+      "record_count": 2816
+    },
+    {
+      "center": 301.735,
+      "average_traffic": 4551.00764419736,
+      "record_count": 1439
+    },
+    {
+      "center": 305.069,
+      "average_traffic": 4779.625748502994,
+      "record_count": 334
+    },
+    {
+      "center": 308.403,
+      "average_traffic": 4912.478260869565,
+      "record_count": 23
+    }
+  ],
+  "rainfall_binned_averages": [
+    {
+      "rainfall_range": "0 mm",
+      "average_traffic": 3288.7949223820156,
+      "record_count": 38522
+    },
+    {
+      "rainfall_range": "(0.1, 1] mm",
+      "average_traffic": 3444.5752808988764,
+      "record_count": 1335
+    },
+    {
+      "rainfall_range": "(1, 5] mm",
+      "average_traffic": 3156.5955249569706,
+      "record_count": 581
+    },
+    {
+      "rainfall_range": ">5 mm",
+      "average_traffic": 2880.985401459854,
+      "record_count": 137
+    }
+  ],
+  "weekly_traffic_time_series": [
+    {
+      "week_start": "2012-10-01",
+      "average_traffic": 3611.9761904761904,
+      "record_count": 126
+    },
+    {
+      "week_start": "2012-10-08",
+      "average_traffic": 3432.7741935483873,
+      "record_count": 155
+    },
+    {
+      "week_start": "2012-10-15",
+      "average_traffic": 3448.5266666666666,
+      "record_count": 150
+    },
+    {
+      "week_start": "2012-10-22",
+      "average_traffic": 3299.256097560976,
+      "record_count": 164
+    },
+    {
+      "week_start": "2012-10-29",
+      "average_traffic": 3376.4011976047905,
+      "record_count": 167
+    },
+    {
+      "week_start": "2012-11-05",
+      "average_traffic": 3362.8475609756097,
+      "record_count": 164
+    },
+    {
+      "week_start": "2012-11-12",
+      "average_traffic": 3322.9397590361446,
+      "record_count": 166
+    },
+    {
+      "week_start": "2012-11-19",
+      "average_traffic": 2890.3475609756097,
+      "record_count": 164
+    },
+    {
+      "week_start": "2012-11-26",
+      "average_traffic": 3316.9268292682927,
+      "record_count": 164
+    },
+    {
+      "week_start": "2012-12-03",
+      "average_traffic": 3208.803680981595,
+      "record_count": 163
+    },
+    {
+      "week_start": "2012-12-10",
+      "average_traffic": 3051.987951807229,
+      "record_count": 166
+    },
+    {
+      "week_start": "2012-12-17",
+      "average_traffic": 3247.878787878788,
+      "record_count": 165
+    },
+    {
+      "week_start": "2012-12-24",
+      "average_traffic": 2532.710843373494,
+      "record_count": 166
+    },
+    {
+      "week_start": "2012-12-31",
+      "average_traffic": 2816.2955974842766,
+      "record_count": 159
+    },
+    {
+      "week_start": "2013-01-07",
+      "average_traffic": 3035.6521739130435,
+      "record_count": 138
+    },
+    {
+      "week_start": "2013-01-14",
+      "average_traffic": 3294.8141025641025,
+      "record_count": 156
+    },
+    {
+      "week_start": "2013-01-21",
+      "average_traffic": 3145.880341880342,
+      "record_count": 117
+    },
+    {
+      "week_start": "2013-01-28",
+      "average_traffic": 3137.4031007751937,
+      "record_count": 129
+    },
+    {
+      "week_start": "2013-02-04",
+      "average_traffic": 3190.794326241135,
+      "record_count": 141
+    },
+    {
+      "week_start": "2013-02-11",
+      "average_traffic": 3373.486301369863,
+      "record_count": 146
+    },
+    {
+      "week_start": "2013-02-18",
+      "average_traffic": 3123.9,
+      "record_count": 150
+    },
+    {
+      "week_start": "2013-02-25",
+      "average_traffic": 3393.987012987013,
+      "record_count": 154
+    },
+    {
+      "week_start": "2013-03-04",
+      "average_traffic": 3085.725,
+      "record_count": 120
+    },
+    {
+      "week_start": "2013-03-11",
+      "average_traffic": 3316.0485436893205,
+      "record_count": 103
+    },
+    {
+      "week_start": "2013-03-18",
+      "average_traffic": 3374.804054054054,
+      "record_count": 148
+    },
+    {
+      "week_start": "2013-03-25",
+      "average_traffic": 3281.4131736526947,
+      "record_count": 167
+    },
+    {
+      "week_start": "2013-04-01",
+      "average_traffic": 3427.33125,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-04-08",
+      "average_traffic": 3251.3214285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2013-04-15",
+      "average_traffic": 3291.327272727273,
+      "record_count": 165
+    },
+    {
+      "week_start": "2013-04-22",
+      "average_traffic": 3473.5361445783133,
+      "record_count": 166
+    },
+    {
+      "week_start": "2013-04-29",
+      "average_traffic": 3469.047904191617,
+      "record_count": 167
+    },
+    {
+      "week_start": "2013-05-06",
+      "average_traffic": 3286.2976190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2013-05-13",
+      "average_traffic": 3443.3353293413174,
+      "record_count": 167
+    },
+    {
+      "week_start": "2013-05-20",
+      "average_traffic": 3214.916167664671,
+      "record_count": 167
+    },
+    {
+      "week_start": "2013-05-27",
+      "average_traffic": 3206.397590361446,
+      "record_count": 166
+    },
+    {
+      "week_start": "2013-06-03",
+      "average_traffic": 3432.6666666666665,
+      "record_count": 168
+    },
+    {
+      "week_start": "2013-06-10",
+      "average_traffic": 3437.387878787879,
+      "record_count": 165
+    },
+    {
+      "week_start": "2013-06-17",
+      "average_traffic": 3123.5238095238096,
+      "record_count": 105
+    },
+    {
+      "week_start": "2013-06-24",
+      "average_traffic": 3532.4146341463415,
+      "record_count": 164
+    },
+    {
+      "week_start": "2013-07-01",
+      "average_traffic": 3023.9030303030304,
+      "record_count": 165
+    },
+    {
+      "week_start": "2013-07-08",
+      "average_traffic": 3495.9036144578313,
+      "record_count": 166
+    },
+    {
+      "week_start": "2013-07-15",
+      "average_traffic": 3467.7,
+      "record_count": 150
+    },
+    {
+      "week_start": "2013-07-22",
+      "average_traffic": 3466.2875,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-07-29",
+      "average_traffic": 3566.51875,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-08-05",
+      "average_traffic": 3554.467105263158,
+      "record_count": 152
+    },
+    {
+      "week_start": "2013-08-12",
+      "average_traffic": 3499.3333333333335,
+      "record_count": 150
+    },
+    {
+      "week_start": "2013-08-19",
+      "average_traffic": 3648.9285714285716,
+      "record_count": 154
+    },
+    {
+      "week_start": "2013-08-26",
+      "average_traffic": 3779.0759493670885,
+      "record_count": 79
+    },
+    {
+      "week_start": "2013-09-02",
+      "average_traffic": 3201.6593406593406,
+      "record_count": 91
+    },
+    {
+      "week_start": "2013-09-09",
+      "average_traffic": 3485.849557522124,
+      "record_count": 113
+    },
+    {
+      "week_start": "2013-09-16",
+      "average_traffic": 3189.7291666666665,
+      "record_count": 96
+    },
+    {
+      "week_start": "2013-09-23",
+      "average_traffic": 3433.3166666666666,
+      "record_count": 120
+    },
+    {
+      "week_start": "2013-09-30",
+      "average_traffic": 3374.8152173913045,
+      "record_count": 92
+    },
+    {
+      "week_start": "2013-10-07",
+      "average_traffic": 3642.6491228070176,
+      "record_count": 114
+    },
+    {
+      "week_start": "2013-10-14",
+      "average_traffic": 3511.4368932038833,
+      "record_count": 103
+    },
+    {
+      "week_start": "2013-10-21",
+      "average_traffic": 4175.258064516129,
+      "record_count": 62
+    },
+    {
+      "week_start": "2013-11-04",
+      "average_traffic": 3319.8190476190475,
+      "record_count": 105
+    },
+    {
+      "week_start": "2013-11-11",
+      "average_traffic": 3386.71875,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-11-18",
+      "average_traffic": 3342.878787878788,
+      "record_count": 165
+    },
+    {
+      "week_start": "2013-11-25",
+      "average_traffic": 2975.08125,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-12-02",
+      "average_traffic": 3085.1,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-12-09",
+      "average_traffic": 3185.825,
+      "record_count": 160
+    },
+    {
+      "week_start": "2013-12-16",
+      "average_traffic": 3152.7124183006536,
+      "record_count": 153
+    },
+    {
+      "week_start": "2013-12-23",
+      "average_traffic": 2464.858974358974,
+      "record_count": 156
+    },
+    {
+      "week_start": "2013-12-30",
+      "average_traffic": 2580.740506329114,
+      "record_count": 158
+    },
+    {
+      "week_start": "2014-01-06",
+      "average_traffic": 2933.7133757961783,
+      "record_count": 157
+    },
+    {
+      "week_start": "2014-01-13",
+      "average_traffic": 3099.980769230769,
+      "record_count": 156
+    },
+    {
+      "week_start": "2014-01-20",
+      "average_traffic": 2958.238993710692,
+      "record_count": 159
+    },
+    {
+      "week_start": "2014-01-27",
+      "average_traffic": 2917.9226190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-02-03",
+      "average_traffic": 3247.9285714285716,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-02-10",
+      "average_traffic": 3206.809523809524,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-02-17",
+      "average_traffic": 2679.1666666666665,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-02-24",
+      "average_traffic": 3154.2619047619046,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-03-03",
+      "average_traffic": 3360.0061728395062,
+      "record_count": 162
+    },
+    {
+      "week_start": "2014-03-10",
+      "average_traffic": 3379.464285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-03-17",
+      "average_traffic": 3241.7738095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-03-24",
+      "average_traffic": 3367.1130952380954,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-03-31",
+      "average_traffic": 3156.431137724551,
+      "record_count": 167
+    },
+    {
+      "week_start": "2014-04-07",
+      "average_traffic": 3505.4226190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-04-14",
+      "average_traffic": 3349.5060240963853,
+      "record_count": 166
+    },
+    {
+      "week_start": "2014-04-21",
+      "average_traffic": 3256.714285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-04-28",
+      "average_traffic": 3159.153846153846,
+      "record_count": 52
+    },
+    {
+      "week_start": "2014-05-05",
+      "average_traffic": 3418.25,
+      "record_count": 164
+    },
+    {
+      "week_start": "2014-05-12",
+      "average_traffic": 3592.7976190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-05-19",
+      "average_traffic": 3351.574850299401,
+      "record_count": 167
+    },
+    {
+      "week_start": "2014-05-26",
+      "average_traffic": 3255.029761904762,
+      "record_count": 168
+    },
+    {
+      "week_start": "2014-06-02",
+      "average_traffic": 3524.086956521739,
+      "record_count": 161
+    },
+    {
+      "week_start": "2014-06-09",
+      "average_traffic": 3203.449275362319,
+      "record_count": 69
+    },
+    {
+      "week_start": "2014-06-16",
+      "average_traffic": 3725.3076923076924,
+      "record_count": 26
+    },
+    {
+      "week_start": "2014-06-23",
+      "average_traffic": 3704.53125,
+      "record_count": 32
+    },
+    {
+      "week_start": "2014-06-30",
+      "average_traffic": 3077.2285714285713,
+      "record_count": 105
+    },
+    {
+      "week_start": "2014-07-07",
+      "average_traffic": 3469.7289156626507,
+      "record_count": 166
+    },
+    {
+      "week_start": "2014-07-14",
+      "average_traffic": 3529.1746987951806,
+      "record_count": 166
+    },
+    {
+      "week_start": "2014-07-21",
+      "average_traffic": 3432.427536231884,
+      "record_count": 138
+    },
+    {
+      "week_start": "2014-07-28",
+      "average_traffic": 4095.565789473684,
+      "record_count": 76
+    },
+    {
+      "week_start": "2014-08-04",
+      "average_traffic": 3823.3058823529414,
+      "record_count": 85
+    },
+    {
+      "week_start": "2015-06-08",
+      "average_traffic": 3094.285714285714,
+      "record_count": 7
+    },
+    {
+      "week_start": "2015-06-15",
+      "average_traffic": 4363.0,
+      "record_count": 2
+    },
+    {
+      "week_start": "2015-06-22",
+      "average_traffic": 3175.8061224489797,
+      "record_count": 98
+    },
+    {
+      "week_start": "2015-06-29",
+      "average_traffic": 3049.031055900621,
+      "record_count": 161
+    },
+    {
+      "week_start": "2015-07-06",
+      "average_traffic": 3270.491017964072,
+      "record_count": 167
+    },
+    {
+      "week_start": "2015-07-13",
+      "average_traffic": 3319.8630952380954,
+      "record_count": 168
+    },
+    {
+      "week_start": "2015-07-20",
+      "average_traffic": 3088.529761904762,
+      "record_count": 168
+    },
+    {
+      "week_start": "2015-07-27",
+      "average_traffic": 3221.3493975903616,
+      "record_count": 166
+    },
+    {
+      "week_start": "2015-08-03",
+      "average_traffic": 3366.365269461078,
+      "record_count": 167
+    },
+    {
+      "week_start": "2015-08-10",
+      "average_traffic": 3390.8263473053894,
+      "record_count": 167
+    },
+    {
+      "week_start": "2015-08-17",
+      "average_traffic": 3375.909638554217,
+      "record_count": 166
+    },
+    {
+      "week_start": "2015-08-24",
+      "average_traffic": 3556.4367088607596,
+      "record_count": 158
+    },
+    {
+      "week_start": "2015-08-31",
+      "average_traffic": 3531.98,
+      "record_count": 150
+    },
+    {
+      "week_start": "2015-09-07",
+      "average_traffic": 3058.589285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2015-09-14",
+      "average_traffic": 3400.55,
+      "record_count": 160
+    },
+    {
+      "week_start": "2015-09-21",
+      "average_traffic": 3365.1176470588234,
+      "record_count": 136
+    },
+    {
+      "week_start": "2015-09-28",
+      "average_traffic": 3421.8333333333335,
+      "record_count": 144
+    },
+    {
+      "week_start": "2015-10-05",
+      "average_traffic": 3086.7361111111113,
+      "record_count": 144
+    },
+    {
+      "week_start": "2015-10-12",
+      "average_traffic": 3233.2605042016808,
+      "record_count": 119
+    },
+    {
+      "week_start": "2015-10-19",
+      "average_traffic": 3619.439024390244,
+      "record_count": 82
+    },
+    {
+      "week_start": "2015-10-26",
+      "average_traffic": 3378.890410958904,
+      "record_count": 73
+    },
+    {
+      "week_start": "2015-11-02",
+      "average_traffic": 3337.7608695652175,
+      "record_count": 92
+    },
+    {
+      "week_start": "2015-11-09",
+      "average_traffic": 3168.7473684210527,
+      "record_count": 95
+    },
+    {
+      "week_start": "2015-11-16",
+      "average_traffic": 3210.6593406593406,
+      "record_count": 91
+    },
+    {
+      "week_start": "2015-11-23",
+      "average_traffic": 2912.1075268817203,
+      "record_count": 93
+    },
+    {
+      "week_start": "2015-11-30",
+      "average_traffic": 3220.5402298850577,
+      "record_count": 87
+    },
+    {
+      "week_start": "2015-12-07",
+      "average_traffic": 3327.4395604395604,
+      "record_count": 91
+    },
+    {
+      "week_start": "2015-12-14",
+      "average_traffic": 3309.2244897959185,
+      "record_count": 98
+    },
+    {
+      "week_start": "2015-12-21",
+      "average_traffic": 2583.429906542056,
+      "record_count": 107
+    },
+    {
+      "week_start": "2015-12-28",
+      "average_traffic": 2583.91452991453,
+      "record_count": 117
+    },
+    {
+      "week_start": "2016-01-04",
+      "average_traffic": 3102.1559633027523,
+      "record_count": 109
+    },
+    {
+      "week_start": "2016-01-11",
+      "average_traffic": 3023.4747474747473,
+      "record_count": 99
+    },
+    {
+      "week_start": "2016-01-18",
+      "average_traffic": 3113.65625,
+      "record_count": 96
+    },
+    {
+      "week_start": "2016-01-25",
+      "average_traffic": 3230.1018518518517,
+      "record_count": 108
+    },
+    {
+      "week_start": "2016-02-01",
+      "average_traffic": 3017.8785714285714,
+      "record_count": 140
+    },
+    {
+      "week_start": "2016-02-08",
+      "average_traffic": 3268.661870503597,
+      "record_count": 139
+    },
+    {
+      "week_start": "2016-02-15",
+      "average_traffic": 3173.1100917431195,
+      "record_count": 109
+    },
+    {
+      "week_start": "2016-02-22",
+      "average_traffic": 3301.4166666666665,
+      "record_count": 108
+    },
+    {
+      "week_start": "2016-02-29",
+      "average_traffic": 3441.511111111111,
+      "record_count": 90
+    },
+    {
+      "week_start": "2016-03-07",
+      "average_traffic": 3467.2244897959185,
+      "record_count": 98
+    },
+    {
+      "week_start": "2016-03-14",
+      "average_traffic": 3356.8278688524592,
+      "record_count": 122
+    },
+    {
+      "week_start": "2016-03-21",
+      "average_traffic": 3173.6548672566373,
+      "record_count": 113
+    },
+    {
+      "week_start": "2016-03-28",
+      "average_traffic": 3599.2285714285713,
+      "record_count": 105
+    },
+    {
+      "week_start": "2016-04-04",
+      "average_traffic": 3458.8581560283687,
+      "record_count": 141
+    },
+    {
+      "week_start": "2016-04-11",
+      "average_traffic": 3422.9565217391305,
+      "record_count": 138
+    },
+    {
+      "week_start": "2016-04-18",
+      "average_traffic": 3564.512658227848,
+      "record_count": 158
+    },
+    {
+      "week_start": "2016-04-25",
+      "average_traffic": 3372.7655172413793,
+      "record_count": 145
+    },
+    {
+      "week_start": "2016-05-02",
+      "average_traffic": 3503.964285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-05-09",
+      "average_traffic": 3414.0178571428573,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-05-16",
+      "average_traffic": 3418.251497005988,
+      "record_count": 167
+    },
+    {
+      "week_start": "2016-05-23",
+      "average_traffic": 3201.735099337748,
+      "record_count": 151
+    },
+    {
+      "week_start": "2016-05-30",
+      "average_traffic": 3190.358974358974,
+      "record_count": 156
+    },
+    {
+      "week_start": "2016-06-06",
+      "average_traffic": 3475.0833333333335,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-06-13",
+      "average_traffic": 3609.5178571428573,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-06-20",
+      "average_traffic": 3503.065476190476,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-06-27",
+      "average_traffic": 3050.263473053892,
+      "record_count": 167
+    },
+    {
+      "week_start": "2016-07-04",
+      "average_traffic": 2813.589285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-07-11",
+      "average_traffic": 3093.864197530864,
+      "record_count": 162
+    },
+    {
+      "week_start": "2016-07-18",
+      "average_traffic": 2493.5476190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-07-25",
+      "average_traffic": 2993.0476190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-08-01",
+      "average_traffic": 3314.7083333333335,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-08-08",
+      "average_traffic": 3176.410714285714,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-08-15",
+      "average_traffic": 3163.7976190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-08-22",
+      "average_traffic": 3227.2874251497005,
+      "record_count": 167
+    },
+    {
+      "week_start": "2016-08-29",
+      "average_traffic": 3105.1151515151514,
+      "record_count": 165
+    },
+    {
+      "week_start": "2016-09-05",
+      "average_traffic": 3058.6071428571427,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-09-12",
+      "average_traffic": 3251.9518072289156,
+      "record_count": 166
+    },
+    {
+      "week_start": "2016-09-19",
+      "average_traffic": 3214.4424242424243,
+      "record_count": 165
+    },
+    {
+      "week_start": "2016-09-26",
+      "average_traffic": 3180.5329341317365,
+      "record_count": 167
+    },
+    {
+      "week_start": "2016-10-03",
+      "average_traffic": 3253.8242424242426,
+      "record_count": 165
+    },
+    {
+      "week_start": "2016-10-10",
+      "average_traffic": 3189.2,
+      "record_count": 160
+    },
+    {
+      "week_start": "2016-10-17",
+      "average_traffic": 3212.9559748427673,
+      "record_count": 159
+    },
+    {
+      "week_start": "2016-10-24",
+      "average_traffic": 3128.565476190476,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-10-31",
+      "average_traffic": 3162.8571428571427,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-11-07",
+      "average_traffic": 3096.3333333333335,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-11-14",
+      "average_traffic": 3115.089285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-11-21",
+      "average_traffic": 2632.6987951807228,
+      "record_count": 166
+    },
+    {
+      "week_start": "2016-11-28",
+      "average_traffic": 3210.7073170731705,
+      "record_count": 164
+    },
+    {
+      "week_start": "2016-12-05",
+      "average_traffic": 3246.425925925926,
+      "record_count": 162
+    },
+    {
+      "week_start": "2016-12-12",
+      "average_traffic": 3019.296296296296,
+      "record_count": 162
+    },
+    {
+      "week_start": "2016-12-19",
+      "average_traffic": 2955.1726190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2016-12-26",
+      "average_traffic": 2905.464285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-01-02",
+      "average_traffic": 2973.3571428571427,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-01-09",
+      "average_traffic": 3018.5773809523807,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-01-16",
+      "average_traffic": 3229.190476190476,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-01-23",
+      "average_traffic": 3328.7261904761904,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-01-30",
+      "average_traffic": 3328.5833333333335,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-02-06",
+      "average_traffic": 3309.0535714285716,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-02-13",
+      "average_traffic": 3495.4025157232704,
+      "record_count": 159
+    },
+    {
+      "week_start": "2017-02-20",
+      "average_traffic": 3328.259259259259,
+      "record_count": 162
+    },
+    {
+      "week_start": "2017-02-27",
+      "average_traffic": 3458.904761904762,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-03-06",
+      "average_traffic": 3546.263473053892,
+      "record_count": 167
+    },
+    {
+      "week_start": "2017-03-13",
+      "average_traffic": 3421.512048192771,
+      "record_count": 166
+    },
+    {
+      "week_start": "2017-03-20",
+      "average_traffic": 3434.377245508982,
+      "record_count": 167
+    },
+    {
+      "week_start": "2017-03-27",
+      "average_traffic": 3544.5,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-04-03",
+      "average_traffic": 3407.3313253012047,
+      "record_count": 166
+    },
+    {
+      "week_start": "2017-04-10",
+      "average_traffic": 3419.3478260869565,
+      "record_count": 161
+    },
+    {
+      "week_start": "2017-04-17",
+      "average_traffic": 3520.4761904761904,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-04-24",
+      "average_traffic": 3470.964285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-05-01",
+      "average_traffic": 3525.8571428571427,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-05-08",
+      "average_traffic": 3530.1488095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-05-15",
+      "average_traffic": 3373.1726190476193,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-05-22",
+      "average_traffic": 3318.6369047619046,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-05-29",
+      "average_traffic": 3288.5773809523807,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-06-05",
+      "average_traffic": 3408.4464285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-06-12",
+      "average_traffic": 3401.4880952380954,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-06-19",
+      "average_traffic": 3456.029761904762,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-06-26",
+      "average_traffic": 3361.628048780488,
+      "record_count": 164
+    },
+    {
+      "week_start": "2017-07-03",
+      "average_traffic": 2985.535714285714,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-07-10",
+      "average_traffic": 3421.9518072289156,
+      "record_count": 166
+    },
+    {
+      "week_start": "2017-07-17",
+      "average_traffic": 3418.75,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-07-24",
+      "average_traffic": 3493.6964285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-07-31",
+      "average_traffic": 3430.7083333333335,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-08-07",
+      "average_traffic": 3455.6785714285716,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-08-14",
+      "average_traffic": 3468.868263473054,
+      "record_count": 167
+    },
+    {
+      "week_start": "2017-08-21",
+      "average_traffic": 3507.904761904762,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-08-28",
+      "average_traffic": 3600.345238095238,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-09-04",
+      "average_traffic": 3249.2738095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-09-11",
+      "average_traffic": 3505.7261904761904,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-09-18",
+      "average_traffic": 3498.509090909091,
+      "record_count": 165
+    },
+    {
+      "week_start": "2017-09-25",
+      "average_traffic": 3578.4131736526947,
+      "record_count": 167
+    },
+    {
+      "week_start": "2017-10-02",
+      "average_traffic": 3426.815476190476,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-10-09",
+      "average_traffic": 3544.2321428571427,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-10-16",
+      "average_traffic": 3484.7738095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-10-23",
+      "average_traffic": 3476.1488095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-10-30",
+      "average_traffic": 3388.4761904761904,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-11-06",
+      "average_traffic": 3458.921212121212,
+      "record_count": 165
+    },
+    {
+      "week_start": "2017-11-13",
+      "average_traffic": 3492.0359281437127,
+      "record_count": 167
+    },
+    {
+      "week_start": "2017-11-20",
+      "average_traffic": 3028.3511904761904,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-11-27",
+      "average_traffic": 3531.1785714285716,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-12-04",
+      "average_traffic": 3209.581818181818,
+      "record_count": 165
+    },
+    {
+      "week_start": "2017-12-11",
+      "average_traffic": 3356.7559523809523,
+      "record_count": 168
+    },
+    {
+      "week_start": "2017-12-18",
+      "average_traffic": 3235.2215568862275,
+      "record_count": 167
+    },
+    {
+      "week_start": "2017-12-25",
+      "average_traffic": 2625.5119047619046,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-01-01",
+      "average_traffic": 2918.1964285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-01-08",
+      "average_traffic": 3072.2440476190477,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-01-15",
+      "average_traffic": 3182.574850299401,
+      "record_count": 167
+    },
+    {
+      "week_start": "2018-01-22",
+      "average_traffic": 3064.1011904761904,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-01-29",
+      "average_traffic": 3292.6167664670656,
+      "record_count": 167
+    },
+    {
+      "week_start": "2018-02-05",
+      "average_traffic": 3365.2559523809523,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-02-12",
+      "average_traffic": 3368.3273809523807,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-02-19",
+      "average_traffic": 3019.9464285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-02-26",
+      "average_traffic": 3421.3214285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-03-05",
+      "average_traffic": 3280.2951807228915,
+      "record_count": 166
+    },
+    {
+      "week_start": "2018-03-12",
+      "average_traffic": 3507.8012048192772,
+      "record_count": 166
+    },
+    {
+      "week_start": "2018-03-19",
+      "average_traffic": 3588.9691358024693,
+      "record_count": 162
+    },
+    {
+      "week_start": "2018-03-26",
+      "average_traffic": 3360.6167664670656,
+      "record_count": 167
+    },
+    {
+      "week_start": "2018-04-02",
+      "average_traffic": 3252.9285714285716,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-04-09",
+      "average_traffic": 2968.160714285714,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-04-16",
+      "average_traffic": 3492.4464285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-04-23",
+      "average_traffic": 3553.6369047619046,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-04-30",
+      "average_traffic": 3475.293413173653,
+      "record_count": 167
+    },
+    {
+      "week_start": "2018-05-07",
+      "average_traffic": 3427.5238095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-05-14",
+      "average_traffic": 3446.809523809524,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-05-21",
+      "average_traffic": 3307.2738095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-05-28",
+      "average_traffic": 3267.1017964071857,
+      "record_count": 167
+    },
+    {
+      "week_start": "2018-06-04",
+      "average_traffic": 3413.6190476190477,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-06-11",
+      "average_traffic": 3393.6428571428573,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-06-18",
+      "average_traffic": 3448.9940476190477,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-06-25",
+      "average_traffic": 3391.5178571428573,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-07-02",
+      "average_traffic": 2937.5,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-07-09",
+      "average_traffic": 3345.160714285714,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-07-16",
+      "average_traffic": 3397.5,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-07-23",
+      "average_traffic": 3370.1488095238096,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-07-30",
+      "average_traffic": 3337.839285714286,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-08-06",
+      "average_traffic": 3333.660606060606,
+      "record_count": 165
+    },
+    {
+      "week_start": "2018-08-13",
+      "average_traffic": 3433.8035714285716,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-08-20",
+      "average_traffic": 3443.2874251497005,
+      "record_count": 167
+    },
+    {
+      "week_start": "2018-08-27",
+      "average_traffic": 3464.1964285714284,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-09-03",
+      "average_traffic": 3147.065476190476,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-09-10",
+      "average_traffic": 3405.625,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-09-17",
+      "average_traffic": 3358.9940476190477,
+      "record_count": 168
+    },
+    {
+      "week_start": "2018-09-24",
+      "average_traffic": 3387.9285714285716,
+      "record_count": 168
+    }
+  ],
+  "visualizations": [
+    {
+      "title": "Traffic volume distribution",
+      "figure": "traffic_volume_distribution.png",
+      "explanation": "The histogram shows the frequency of hourly traffic-volume values from 0 to 7,280 vehicles. The mean is 3,290.7 and the median is 3,423.0; differences between them indicate distribution asymmetry."
+    },
+    {
+      "title": "Average traffic by hour",
+      "figure": "average_traffic_by_hour.png",
+      "explanation": "Hourly averages highlight recurring within-day demand. The three highest observed hourly averages are 16:00 (5,708.6), 17:00 (5,350.8), 15:00 (5,271.7). These are dataset-level peak hours, not a forecast."
+    },
+    {
+      "title": "Traffic by day of week",
+      "figure": "traffic_by_day_of_week.png",
+      "explanation": "Friday has the highest daily average (3,674.8); Sunday has the lowest (2,426.2)."
+    },
+    {
+      "title": "Traffic by month",
+      "figure": "traffic_by_month.png",
+      "explanation": "Aug is the highest-average month (3,430.3); Dec is the lowest (3,040.2). These are descriptive averages and do not establish a cause."
+    },
+    {
+      "title": "Weekday versus weekend",
+      "figure": "weekday_vs_weekend.png",
+      "explanation": "This compares average hourly traffic on weekdays and weekends. Weekend traffic is 26.2% lower than weekday traffic."
+    },
+    {
+      "title": "Traffic by weather condition",
+      "figure": "traffic_by_weather.png",
+      "explanation": "Among weather groups with at least 100 hours, Haze has the highest mean (3,668.8, n=478) and Fog the lowest (2,653.8, n=617). Group sizes differ, so treat this as an association rather than a weather effect."
+    },
+    {
+      "title": "Temperature versus traffic",
+      "figure": "temperature_vs_traffic.png",
+      "explanation": "Each point is a Spark-computed mean traffic volume for a temperature bin; marker size indicates the number of records. The Pearson correlation across non-null temperature and traffic records is 0.140 (40,575 temperature observations)."
+    },
+    {
+      "title": "Rainfall versus traffic",
+      "figure": "rainfall_vs_traffic.png",
+      "explanation": "Hourly rainfall is grouped into five readable ranges. (0.1, 1] mm has the highest observed average (3,444.6, n=1,335); >5 mm has the lowest (2,881.0, n=137). Rain groups may have very different sample sizes."
+    },
+    {
+      "title": "Traffic volume over time",
+      "figure": "traffic_volume_over_time.png",
+      "explanation": "The time series uses weekly means from 2012-10-01 through 2018-09-24. The first-to-last weekly average change is -6.2%. Weekly averaging makes long-term movement easier to see than hourly noise. The line is broken where a whole week has no data."
+    }
+  ]
+}

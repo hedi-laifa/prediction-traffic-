@@ -1,0 +1,176 @@
+{
+  "method": "Predicted volume with thresholds",
+  "regression_model_path": "models/traffic_regression",
+  "thresholds": {
+    "low_upper": 2208.0,
+    "moderate_upper": 4567.0
+  },
+  "training_traffic_distribution": {
+    "training_row_count": 28403,
+    "minimum": 0,
+    "maximum": 7280,
+    "mean": 3264.5920853430976,
+    "stddev": 1989.3250018781987,
+    "approximate_33rd_percentile": 2208.0,
+    "approximate_median": 3358.0,
+    "approximate_67th_percentile": 4567.0,
+    "quantile_relative_error": 0.001,
+    "histogram": [
+      {
+        "lower": 0.0,
+        "upper": 364.0,
+        "count": 1941
+      },
+      {
+        "lower": 364.0,
+        "upper": 728.0,
+        "count": 2806
+      },
+      {
+        "lower": 728.0,
+        "upper": 1092.0,
+        "count": 1975
+      },
+      {
+        "lower": 1092.0,
+        "upper": 1456.0,
+        "count": 994
+      },
+      {
+        "lower": 1456.0,
+        "upper": 1820.0,
+        "count": 761
+      },
+      {
+        "lower": 1820.0,
+        "upper": 2184.0,
+        "count": 917
+      },
+      {
+        "lower": 2184.0,
+        "upper": 2548.0,
+        "count": 1112
+      },
+      {
+        "lower": 2548.0,
+        "upper": 2912.0,
+        "count": 1842
+      },
+      {
+        "lower": 2912.0,
+        "upper": 3276.0,
+        "count": 1541
+      },
+      {
+        "lower": 3276.0,
+        "upper": 3640.0,
+        "count": 1190
+      },
+      {
+        "lower": 3640.0,
+        "upper": 4004.0,
+        "count": 999
+      },
+      {
+        "lower": 4004.0,
+        "upper": 4368.0,
+        "count": 1566
+      },
+      {
+        "lower": 4368.0,
+        "upper": 4732.0,
+        "count": 2312
+      },
+      {
+        "lower": 4732.0,
+        "upper": 5096.0,
+        "count": 2193
+      },
+      {
+        "lower": 5096.0,
+        "upper": 5460.0,
+        "count": 1818
+      },
+      {
+        "lower": 5460.0,
+        "upper": 5824.0,
+        "count": 1567
+      },
+      {
+        "lower": 5824.0,
+        "upper": 6188.0,
+        "count": 1382
+      },
+      {
+        "lower": 6188.0,
+        "upper": 6552.0,
+        "count": 921
+      },
+      {
+        "lower": 6552.0,
+        "upper": 6916.0,
+        "count": 484
+      },
+      {
+        "lower": 6916.0,
+        "upper": 7280.0,
+        "count": 82
+      }
+    ]
+  },
+  "split_summary": {
+    "train": {
+      "row_count": 28403,
+      "start": "2012-10-02 09:00:00",
+      "end": "2017-05-10 05:00:00"
+    },
+    "validation": {
+      "row_count": 6086,
+      "start": "2017-05-10 06:00:00",
+      "end": "2018-01-19 15:00:00"
+    },
+    "test": {
+      "row_count": 6086,
+      "start": "2018-01-19 16:00:00",
+      "end": "2018-09-30 23:00:00"
+    },
+    "configured_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15000000000000005
+    },
+    "timestamp_boundaries": {
+      "train_through_epoch_seconds": 1494410400,
+      "validation_through_epoch_seconds": 1516395600
+    }
+  },
+  "class_to_index": {
+    "Low": 0,
+    "Moderate": 1,
+    "High": 2
+  },
+  "threshold_source": "Chronological training partition only",
+  "random_seed": 42,
+  "random_forest": {
+    "num_trees": 100,
+    "max_depth": 10
+  },
+  "feature_columns": [
+    "hour",
+    "day_of_week",
+    "month",
+    "weekend",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main",
+    "holiday",
+    "traffic_volume_lag_1h",
+    "traffic_volume_lag_24h"
+  ],
+  "excluded_from_features": [
+    "traffic_volume",
+    "date_time"
+  ]
+}

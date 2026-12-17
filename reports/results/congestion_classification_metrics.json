@@ -1,0 +1,666 @@
+{
+  "model": "Predicted volume with thresholds",
+  "best_method_on_validation": "Predicted volume with thresholds",
+  "methods": [
+    {
+      "method": "Baseline: usual level for hour and weekday",
+      "uses_recent_traffic": false,
+      "validation": {
+        "accuracy": 0.8935261255340124,
+        "precision": 0.8928420096805316,
+        "recall": 0.8935261255340126,
+        "f1": 0.8928003326090941,
+        "macro_f1": 0.8941406523103962,
+        "recall_by_class": {
+          "Low": 0.9619852164730729,
+          "Moderate": 0.8172888015717092,
+          "High": 0.9053803339517625
+        },
+        "f1_by_class": {
+          "Low": 0.9492055222714249,
+          "Moderate": 0.8418922337465217,
+          "High": 0.891324200913242
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1822,
+              49,
+              23
+            ],
+            [
+              123,
+              1664,
+              249
+            ],
+            [
+              0,
+              204,
+              1952
+            ]
+          ],
+          "actual_support": [
+            1894,
+            2036,
+            2156
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.900591521524811,
+        "precision": 0.9003881785487104,
+        "recall": 0.900591521524811,
+        "f1": 0.9004367675834535,
+        "macro_f1": 0.9005700094399086,
+        "recall_by_class": {
+          "Low": 0.9487704918032787,
+          "Moderate": 0.8420253164556962,
+          "High": 0.9106067623899954
+        },
+        "f1_by_class": {
+          "Low": 0.9492567913890313,
+          "Moderate": 0.8502044989775052,
+          "High": 0.9022487379531895
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1852,
+              81,
+              19
+            ],
+            [
+              98,
+              1663,
+              214
+            ],
+            [
+              0,
+              193,
+              1966
+            ]
+          ],
+          "actual_support": [
+            1952,
+            1975,
+            2159
+          ]
+        }
+      }
+    },
+    {
+      "method": "Random Forest: calendar and weather",
+      "uses_recent_traffic": false,
+      "validation": {
+        "accuracy": 0.8506408149852119,
+        "precision": 0.8576594565012075,
+        "recall": 0.8506408149852119,
+        "f1": 0.8509661639488688,
+        "macro_f1": 0.8529281398739558,
+        "recall_by_class": {
+          "Low": 0.8870116156282999,
+          "Moderate": 0.7524557956777996,
+          "High": 0.9114100185528757
+        },
+        "f1_by_class": {
+          "Low": 0.9258748966657482,
+          "Moderate": 0.7931659332125292,
+          "High": 0.8397435897435898
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1680,
+              104,
+              110
+            ],
+            [
+              55,
+              1532,
+              449
+            ],
+            [
+              0,
+              191,
+              1965
+            ]
+          ],
+          "actual_support": [
+            1894,
+            2036,
+            2156
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.8491620111731844,
+        "precision": 0.8567431375633515,
+        "recall": 0.8491620111731844,
+        "f1": 0.8500005538651076,
+        "macro_f1": 0.850486911955049,
+        "recall_by_class": {
+          "Low": 0.8652663934426229,
+          "Moderate": 0.7670886075949367,
+          "High": 0.9096804075961094
+        },
+        "f1_by_class": {
+          "Low": 0.9171870757534618,
+          "Moderate": 0.7915360501567398,
+          "High": 0.8427376099549453
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1689,
+              143,
+              120
+            ],
+            [
+              42,
+              1515,
+              418
+            ],
+            [
+              0,
+              195,
+              1964
+            ]
+          ],
+          "actual_support": [
+            1952,
+            1975,
+            2159
+          ]
+        }
+      }
+    },
+    {
+      "method": "Random Forest: with recent traffic",
+      "uses_recent_traffic": true,
+      "validation": {
+        "accuracy": 0.9176799211304634,
+        "precision": 0.9174464436125089,
+        "recall": 0.9176799211304634,
+        "f1": 0.9172398173459434,
+        "macro_f1": 0.918273540478984,
+        "recall_by_class": {
+          "Low": 0.9672650475184794,
+          "Moderate": 0.8521611001964636,
+          "High": 0.9359925788497218
+        },
+        "f1_by_class": {
+          "Low": 0.9624376149198844,
+          "Moderate": 0.874275636180398,
+          "High": 0.9181073703366697
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1832,
+              61,
+              1
+            ],
+            [
+              80,
+              1735,
+              221
+            ],
+            [
+              1,
+              137,
+              2018
+            ]
+          ],
+          "actual_support": [
+            1894,
+            2036,
+            2156
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.9175156095957936,
+        "precision": 0.9178189369883247,
+        "recall": 0.9175156095957937,
+        "f1": 0.9174154411748265,
+        "macro_f1": 0.9175026941428394,
+        "recall_by_class": {
+          "Low": 0.9513319672131147,
+          "Moderate": 0.8587341772151899,
+          "High": 0.9407132931912923
+        },
+        "f1_by_class": {
+          "Low": 0.9609314359637775,
+          "Moderate": 0.8715313463514902,
+          "High": 0.9200453001132503
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1857,
+              93,
+              2
+            ],
+            [
+              56,
+              1696,
+              223
+            ],
+            [
+              0,
+              128,
+              2031
+            ]
+          ],
+          "actual_support": [
+            1952,
+            1975,
+            2159
+          ]
+        }
+      }
+    },
+    {
+      "method": "Predicted volume with thresholds",
+      "uses_recent_traffic": true,
+      "validation": {
+        "accuracy": 0.9227735787052251,
+        "precision": 0.9230502145053903,
+        "recall": 0.922773578705225,
+        "f1": 0.9226995236301131,
+        "macro_f1": 0.9234869382361722,
+        "recall_by_class": {
+          "Low": 0.9503695881731784,
+          "Moderate": 0.8722986247544204,
+          "High": 0.9461966604823747
+        },
+        "f1_by_class": {
+          "Low": 0.960256068284876,
+          "Moderate": 0.8831427150671308,
+          "High": 0.9270620313565099
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1800,
+              94,
+              0
+            ],
+            [
+              55,
+              1776,
+              205
+            ],
+            [
+              0,
+              116,
+              2040
+            ]
+          ],
+          "actual_support": [
+            1894,
+            2036,
+            2156
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.919158724942491,
+        "precision": 0.9199543460405287,
+        "recall": 0.9191587249424911,
+        "f1": 0.9192339902627079,
+        "macro_f1": 0.9191034853784527,
+        "recall_by_class": {
+          "Low": 0.9349385245901639,
+          "Moderate": 0.8698734177215189,
+          "High": 0.9499768411301528
+        },
+        "f1_by_class": {
+          "Low": 0.9544979079497908,
+          "Moderate": 0.8749681690858161,
+          "High": 0.9278443790997511
+        },
+        "confusion_matrix": {
+          "class_order": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              1825,
+              126,
+              1
+            ],
+            [
+              47,
+              1718,
+              210
+            ],
+            [
+              0,
+              108,
+              2051
+            ]
+          ],
+          "actual_support": [
+            1952,
+            1975,
+            2159
+          ]
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "low_upper": 2208.0,
+    "moderate_upper": 4567.0
+  },
+  "threshold_source": "Approximate one-third and two-thirds quantiles calculated from chronological training traffic_volume only.",
+  "training_traffic_distribution": {
+    "training_row_count": 28403,
+    "minimum": 0,
+    "maximum": 7280,
+    "mean": 3264.5920853430976,
+    "stddev": 1989.3250018781987,
+    "approximate_33rd_percentile": 2208.0,
+    "approximate_median": 3358.0,
+    "approximate_67th_percentile": 4567.0,
+    "quantile_relative_error": 0.001,
+    "histogram": [
+      {
+        "lower": 0.0,
+        "upper": 364.0,
+        "count": 1941
+      },
+      {
+        "lower": 364.0,
+        "upper": 728.0,
+        "count": 2806
+      },
+      {
+        "lower": 728.0,
+        "upper": 1092.0,
+        "count": 1975
+      },
+      {
+        "lower": 1092.0,
+        "upper": 1456.0,
+        "count": 994
+      },
+      {
+        "lower": 1456.0,
+        "upper": 1820.0,
+        "count": 761
+      },
+      {
+        "lower": 1820.0,
+        "upper": 2184.0,
+        "count": 917
+      },
+      {
+        "lower": 2184.0,
+        "upper": 2548.0,
+        "count": 1112
+      },
+      {
+        "lower": 2548.0,
+        "upper": 2912.0,
+        "count": 1842
+      },
+      {
+        "lower": 2912.0,
+        "upper": 3276.0,
+        "count": 1541
+      },
+      {
+        "lower": 3276.0,
+        "upper": 3640.0,
+        "count": 1190
+      },
+      {
+        "lower": 3640.0,
+        "upper": 4004.0,
+        "count": 999
+      },
+      {
+        "lower": 4004.0,
+        "upper": 4368.0,
+        "count": 1566
+      },
+      {
+        "lower": 4368.0,
+        "upper": 4732.0,
+        "count": 2312
+      },
+      {
+        "lower": 4732.0,
+        "upper": 5096.0,
+        "count": 2193
+      },
+      {
+        "lower": 5096.0,
+        "upper": 5460.0,
+        "count": 1818
+      },
+      {
+        "lower": 5460.0,
+        "upper": 5824.0,
+        "count": 1567
+      },
+      {
+        "lower": 5824.0,
+        "upper": 6188.0,
+        "count": 1382
+      },
+      {
+        "lower": 6188.0,
+        "upper": 6552.0,
+        "count": 921
+      },
+      {
+        "lower": 6552.0,
+        "upper": 6916.0,
+        "count": 484
+      },
+      {
+        "lower": 6916.0,
+        "upper": 7280.0,
+        "count": 82
+      }
+    ]
+  },
+  "split_summary": {
+    "train": {
+      "row_count": 28403,
+      "start": "2012-10-02 09:00:00",
+      "end": "2017-05-10 05:00:00"
+    },
+    "validation": {
+      "row_count": 6086,
+      "start": "2017-05-10 06:00:00",
+      "end": "2018-01-19 15:00:00"
+    },
+    "test": {
+      "row_count": 6086,
+      "start": "2018-01-19 16:00:00",
+      "end": "2018-09-30 23:00:00"
+    },
+    "configured_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15000000000000005
+    },
+    "timestamp_boundaries": {
+      "train_through_epoch_seconds": 1494410400,
+      "validation_through_epoch_seconds": 1516395600
+    }
+  },
+  "class_counts_by_split": {
+    "train": {
+      "Low": 9455,
+      "Moderate": 9454,
+      "High": 9494
+    },
+    "validation": {
+      "Low": 1894,
+      "Moderate": 2036,
+      "High": 2156
+    },
+    "test": {
+      "Low": 1952,
+      "Moderate": 1975,
+      "High": 2159
+    }
+  },
+  "validation_metrics": {
+    "accuracy": 0.9227735787052251,
+    "precision": 0.9230502145053903,
+    "recall": 0.922773578705225,
+    "f1": 0.9226995236301131,
+    "macro_f1": 0.9234869382361722,
+    "recall_by_class": {
+      "Low": 0.9503695881731784,
+      "Moderate": 0.8722986247544204,
+      "High": 0.9461966604823747
+    },
+    "f1_by_class": {
+      "Low": 0.960256068284876,
+      "Moderate": 0.8831427150671308,
+      "High": 0.9270620313565099
+    },
+    "confusion_matrix": {
+      "class_order": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          1800,
+          94,
+          0
+        ],
+        [
+          55,
+          1776,
+          205
+        ],
+        [
+          0,
+          116,
+          2040
+        ]
+      ],
+      "actual_support": [
+        1894,
+        2036,
+        2156
+      ]
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.919158724942491,
+    "precision": 0.9199543460405287,
+    "recall": 0.9191587249424911,
+    "f1": 0.9192339902627079,
+    "macro_f1": 0.9191034853784527,
+    "recall_by_class": {
+      "Low": 0.9349385245901639,
+      "Moderate": 0.8698734177215189,
+      "High": 0.9499768411301528
+    },
+    "f1_by_class": {
+      "Low": 0.9544979079497908,
+      "Moderate": 0.8749681690858161,
+      "High": 0.9278443790997511
+    },
+    "confusion_matrix": {
+      "class_order": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          1825,
+          126,
+          1
+        ],
+        [
+          47,
+          1718,
+          210
+        ],
+        [
+          0,
+          108,
+          2051
+        ]
+      ],
+      "actual_support": [
+        1952,
+        1975,
+        2159
+      ]
+    }
+  },
+  "feature_columns": [
+    "hour",
+    "day_of_week",
+    "month",
+    "weekend",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main",
+    "holiday",
+    "traffic_volume_lag_1h",
+    "traffic_volume_lag_24h"
+  ],
+  "excluded_from_features": [
+    "traffic_volume",
+    "date_time"
+  ],
+  "visualizations": [
+    "congestion_classification_metrics.png",
+    "congestion_confusion_matrix.png",
+    "training_traffic_volume_distribution.png"
+  ]
+}

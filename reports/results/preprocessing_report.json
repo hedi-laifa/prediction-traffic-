@@ -1,0 +1,98 @@
+{
+  "dataset": "UCI Metro Interstate Traffic Volume (ID 492)",
+  "input_path": "data/raw/Metro_Interstate_Traffic_Volume.csv.gz",
+  "output_path": "data/processed/traffic_cleaned.parquet",
+  "source_row_count": 48204,
+  "duplicate_records_removed": 17,
+  "deduplicated_row_count": 48187,
+  "repeated_hour_rows_removed": 7612,
+  "holiday_hours_labelled": 1257,
+  "holiday_dates_labelled": 56,
+  "holiday_dates_added_from_calendar": {
+    "2013-01-21": "Martin Luther King Jr Day",
+    "2014-07-04": "Independence Day",
+    "2016-01-18": "Martin Luther King Jr Day"
+  },
+  "missing_values_before_cleaning": {
+    "holiday": 0,
+    "temp": 0,
+    "rain_1h": 0,
+    "snow_1h": 0,
+    "clouds_all": 0,
+    "weather_main": 0,
+    "weather_description": 0,
+    "date_time": 0,
+    "traffic_volume": 0
+  },
+  "invalid_value_counts": {
+    "temp": 10,
+    "rain_1h": 1,
+    "snow_1h": 0,
+    "clouds_all": 0,
+    "traffic_volume": 0
+  },
+  "invalid_timestamp_records": 0,
+  "timestamp_records_removed": 0,
+  "missing_values_after_validation": {
+    "holiday": 0,
+    "temp": 10,
+    "rain_1h": 1,
+    "snow_1h": 0,
+    "clouds_all": 0,
+    "weather_main": 0,
+    "weather_description": 0,
+    "traffic_volume": 0,
+    "date_time": 0
+  },
+  "missing_values_after_causal_weather_fill": {
+    "holiday": 0,
+    "temp": 0,
+    "rain_1h": 0,
+    "snow_1h": 0,
+    "clouds_all": 0,
+    "weather_main": 0,
+    "weather_description": 0,
+    "traffic_volume": 0,
+    "date_time": 0
+  },
+  "blank_or_null_categorical_values_normalized": {
+    "holiday": 0,
+    "weather_main": 0,
+    "weather_description": 0
+  },
+  "numeric_weather_forward_fill_counts": {
+    "temp": 10,
+    "rain_1h": 1,
+    "snow_1h": 0,
+    "clouds_all": 0
+  },
+  "missing_or_invalid_traffic_volume_records_removed": 0,
+  "output_row_count": 40575,
+  "output_columns": [
+    "holiday",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main",
+    "weather_description",
+    "traffic_volume",
+    "date_time",
+    "hour",
+    "day",
+    "month",
+    "day_of_week",
+    "weekend"
+  ],
+  "decisions": {
+    "duplicates": "Remove exact full-row duplicates, then keep one row per date_time. Repeated hours have the same traffic_volume and differ only in weather, so the most severe weather_main is kept (Thunderstorm/Squall, Snow, Rain, Drizzle, Fog, Mist, Haze, Smoke, Clouds, Clear). Ties use most rain, snow, clouds, highest temperature, then alphabetical order. Conflicting volumes stop the run.",
+    "holidays": "The source labels only the midnight row. The label is copied to every hour of that date. Three federal holidays without a midnight row are added from a documented list.",
+    "invalid_values": "Treat non-positive Kelvin temperatures, negative precipitation, hourly rain above 200 mm, cloud cover outside 0-100%, non-finite weather measurements, and negative traffic counts as invalid; set invalid values to null before imputing weather fields.",
+    "weather_imputation": "Forward-fill missing or invalid weather measurements from the most recent valid row at or before the timestamp. This uses no later observations. Leading missing values without a prior valid measurement remain null and are reported rather than filled from the future or from a full-dataset statistic.",
+    "categorical_values": "Trim whitespace and replace blank or null holiday/weather labels with 'Unknown'; retain the original categorical text rather than fitting encoders before a train/test split.",
+    "timestamp_values": "Parse date_time using the configured format and remove rows with missing or unparseable timestamps because requested temporal features cannot be derived from them.",
+    "traffic_volume": "Do not impute the target. Remove rows with missing or invalid traffic_volume because inventing the observed target would distort later supervised training and evaluation.",
+    "temporal_features": "Derive hour, day-of-month, month, Spark day_of_week (1=Sunday through 7=Saturday), and weekend from date_time only. No lagged, rolling, or future-derived information is added.",
+    "raw_data": "Input CSV is read-only and is never modified."
+  }
+}

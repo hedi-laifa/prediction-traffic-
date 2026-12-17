@@ -1,0 +1,286 @@
+{
+  "traffic_data_mode": "simulated_historical_replay",
+  "rows": 6086,
+  "distinct_hours": 6086,
+  "batches": 37,
+  "start": "2018-01-19 16:00",
+  "end": "2018-09-30 23:00",
+  "matches_batch_predictions": true,
+  "largest_difference_from_batch": 0.0,
+  "volume_metrics": {
+    "mae": 201.65931600409277,
+    "rmse": 293.66108894890107,
+    "r2": 0.9779919529383537
+  },
+  "congestion_metrics": {
+    "accuracy": 0.919158724942491,
+    "precision": 0.9199543460405287,
+    "recall": 0.9191587249424911,
+    "f1": 0.9192339902627079,
+    "macro_f1": 0.9191034853784527,
+    "recall_by_class": {
+      "Low": 0.9349385245901639,
+      "Moderate": 0.8698734177215189,
+      "High": 0.9499768411301528
+    },
+    "f1_by_class": {
+      "Low": 0.9544979079497908,
+      "Moderate": 0.8749681690858161,
+      "High": 0.9278443790997511
+    },
+    "confusion_matrix": {
+      "class_order": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          1825,
+          126,
+          1
+        ],
+        [
+          47,
+          1718,
+          210
+        ],
+        [
+          0,
+          108,
+          2051
+        ]
+      ],
+      "actual_support": [
+        1952,
+        1975,
+        2159
+      ]
+    }
+  },
+  "error_breakdown": {
+    "day_type": [
+      {
+        "group": "Holiday",
+        "hours": 119,
+        "mae": 321.48310250881224
+      },
+      {
+        "group": "Ordinary weekday",
+        "hours": 4201,
+        "mae": 199.50728210676618
+      },
+      {
+        "group": "Weekend",
+        "hours": 1766,
+        "mae": 198.70442574849167
+      }
+    ],
+    "weather": [
+      {
+        "group": "Clear",
+        "hours": 2121,
+        "mae": 185.2932721871898
+      },
+      {
+        "group": "Clouds",
+        "hours": 1877,
+        "mae": 211.07716291879584
+      },
+      {
+        "group": "Drizzle",
+        "hours": 37,
+        "mae": 185.44574973679454
+      },
+      {
+        "group": "Fog",
+        "hours": 99,
+        "mae": 127.03068428224218
+      },
+      {
+        "group": "Haze",
+        "hours": 81,
+        "mae": 183.82618118815037
+      },
+      {
+        "group": "Mist",
+        "hours": 387,
+        "mae": 165.786474401327
+      },
+      {
+        "group": "Rain",
+        "hours": 775,
+        "mae": 181.99532452472954
+      },
+      {
+        "group": "Smoke",
+        "hours": 2,
+        "mae": 202.21740470854456
+      },
+      {
+        "group": "Snow",
+        "hours": 439,
+        "mae": 319.3540314594364
+      },
+      {
+        "group": "Thunderstorm",
+        "hours": 268,
+        "mae": 216.28986646554716
+      }
+    ],
+    "hour": [
+      {
+        "group": 0,
+        "hours": 254,
+        "mae": 111.52037120047785
+      },
+      {
+        "group": 1,
+        "hours": 254,
+        "mae": 64.40871746593744
+      },
+      {
+        "group": 2,
+        "hours": 246,
+        "mae": 45.34649111133357
+      },
+      {
+        "group": 3,
+        "hours": 251,
+        "mae": 33.80237018140101
+      },
+      {
+        "group": 4,
+        "hours": 253,
+        "mae": 104.29115447389462
+      },
+      {
+        "group": 5,
+        "hours": 253,
+        "mae": 161.5153273318433
+      },
+      {
+        "group": 6,
+        "hours": 253,
+        "mae": 224.8470667977271
+      },
+      {
+        "group": 7,
+        "hours": 252,
+        "mae": 237.54471423666462
+      },
+      {
+        "group": 8,
+        "hours": 253,
+        "mae": 237.3664218569626
+      },
+      {
+        "group": 9,
+        "hours": 253,
+        "mae": 212.12369267041967
+      },
+      {
+        "group": 10,
+        "hours": 254,
+        "mae": 226.56013820712636
+      },
+      {
+        "group": 11,
+        "hours": 254,
+        "mae": 177.402826035968
+      },
+      {
+        "group": 12,
+        "hours": 254,
+        "mae": 182.46722602827344
+      },
+      {
+        "group": 13,
+        "hours": 254,
+        "mae": 178.53167936409506
+      },
+      {
+        "group": 14,
+        "hours": 254,
+        "mae": 176.80747975388772
+      },
+      {
+        "group": 15,
+        "hours": 254,
+        "mae": 278.1263518203684
+      },
+      {
+        "group": 16,
+        "hours": 255,
+        "mae": 326.79460069725536
+      },
+      {
+        "group": 17,
+        "hours": 255,
+        "mae": 288.2394808756724
+      },
+      {
+        "group": 18,
+        "hours": 255,
+        "mae": 246.06514943550712
+      },
+      {
+        "group": 19,
+        "hours": 255,
+        "mae": 246.43896264495515
+      },
+      {
+        "group": 20,
+        "hours": 255,
+        "mae": 172.33920427162752
+      },
+      {
+        "group": 21,
+        "hours": 255,
+        "mae": 295.6857149205351
+      },
+      {
+        "group": 22,
+        "hours": 255,
+        "mae": 338.77609252244497
+      },
+      {
+        "group": 23,
+        "hours": 255,
+        "mae": 263.7072812347745
+      }
+    ]
+  },
+  "largest_errors": [
+    {
+      "hour": "2018-05-21 13:00",
+      "traffic_volume": 2040,
+      "predicted": 4841.0,
+      "weather_main": "Clouds"
+    },
+    {
+      "hour": "2018-03-05 17:00",
+      "traffic_volume": 1953,
+      "predicted": 4038.0,
+      "weather_main": "Snow"
+    },
+    {
+      "hour": "2018-01-22 15:00",
+      "traffic_volume": 2132,
+      "predicted": 4113.0,
+      "weather_main": "Snow"
+    },
+    {
+      "hour": "2018-05-21 14:00",
+      "traffic_volume": 4224,
+      "predicted": 2373.0,
+      "weather_main": "Clouds"
+    },
+    {
+      "hour": "2018-03-25 22:00",
+      "traffic_volume": 1794,
+      "predicted": 3602.0,
+      "weather_main": "Clouds"
+    }
+  ]
+}

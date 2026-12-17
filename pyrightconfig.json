@@ -1,0 +1,5 @@
+{
+  "include": ["src", "scripts", "dashboard", "tests"],
+  "extraPaths": ["src"],
+  "pythonVersion": "3.11"
+}

@@ -1,0 +1,6 @@
+pyspark==3.5.3
+streamlit==1.39.0
+PyYAML==6.0.2
+matplotlib==3.9.2
+altair>=5.4,<6
+pandas>=2.2,<3

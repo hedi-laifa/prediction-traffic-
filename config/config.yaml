@@ -1,0 +1,57 @@
+dataset:
+  path: data/raw/Metro_Interstate_Traffic_Volume.csv.gz
+  header: true
+  timestamp_format: "yyyy-MM-dd HH:mm:ss"
+
+preprocessing:
+  output_path: data/processed/traffic_cleaned.parquet
+  report_path: reports/results/preprocessing_report.json
+
+eda:
+  input_path: data/processed/traffic_cleaned.parquet
+  figures_path: reports/figures
+  report_path: reports/summaries/eda_report.md
+  statistics_path: reports/results/eda_statistics.json
+
+modeling:
+  input_path: data/processed/traffic_cleaned.parquet
+  model_path: models/traffic_regression
+  results_path: reports/results/model_results.csv
+  metrics_path: reports/results/model_metrics.json
+  report_path: reports/summaries/model_evaluation.md
+  figures_path: reports/figures
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  random_seed: 42
+
+classification:
+  input_path: data/processed/traffic_cleaned.parquet
+  metadata_path: reports/results/congestion_classifier_metadata.json
+  results_path: reports/results/congestion_classification_metrics.json
+  results_csv_path: reports/results/congestion_classification_results.csv
+  report_path: reports/summaries/congestion_classification_report.md
+  figures_path: reports/figures
+  predictions_path: data/predictions/congestion_predictions.parquet
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  random_seed: 42
+
+streaming:
+  input_path: data/streaming/input
+  output_path: data/streaming/output
+  checkpoint_path: data/streaming/checkpoints
+  history_path: data/processed/traffic_cleaned.parquet
+  simulation_source_path: data/processed/traffic_cleaned.parquet
+  # Start of the test period, so the demo never replays training hours.
+  simulation_start: "2018-01-19 16:00:00"
+  report_path: reports/streaming
+  trigger_interval: "2 seconds"
+  max_files_per_trigger: 1
+  records_per_file: 24
+  interval_seconds: 1.0
+
+spark:
+  app_name: "Urban Traffic Prediction and Congestion Detection"
+  master: "local[*]"
+  log_level: "WARN"
+  session_timezone: "America/Chicago"
